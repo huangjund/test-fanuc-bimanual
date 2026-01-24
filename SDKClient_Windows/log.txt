@@ -1,0 +1,4 @@
+
+2026-01-23 18:34:44 : SDKClient_Windows.exe : DEBUG : ManusInit: creating DeviceManager and CCallbacks
+2026-01-23 18:34:44 : SDKClient_Windows.exe : DEBUG : ManusInit: finished successful
+2026-01-23 18:34:57 : SDKClient_Windows.exe : DEBUG : DeviceManager::~DeviceManager()
